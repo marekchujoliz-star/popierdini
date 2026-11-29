@@ -1,4 +1,4 @@
-# 📊 TrendWatch report - 2026-11-28 12:51 UTC
+# 📊 TrendWatch report - 2026-11-29 13:11 UTC
 
 ## 🚀 Watchlist breakouts
 
