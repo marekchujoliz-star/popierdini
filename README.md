@@ -35,13 +35,13 @@ Fork it → add one free key → pick your keywords → GitHub Actions watches t
 
 <!--TRENDWATCH:START-->
 
-### 📊 Live trends - updated 2026-12-06 13:11 UTC
+### 📊 Live trends - updated 2026-12-07 14:59 UTC
 
 <img src="reports/latest.svg" alt="Latest TrendWatch trends" width="600">
 
 **🚀 Breakouts on the watchlist**
 
-- 📈 **Roblox game trends** is breaking out on youtube: +64% over 7D  (1M -25%, 3M +999999%)
+- ↗️ **Roblox game trends** is breaking out on youtube: +43% over 7D  (1M +999999%, 3M +999999%)
 
 <sub>Auto-updated by TrendWatch · powered by [Trends MCP](https://www.trendsmcp.ai)</sub>
 
