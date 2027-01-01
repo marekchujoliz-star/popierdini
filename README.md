@@ -35,13 +35,11 @@ Fork it → add one free key → pick your keywords → GitHub Actions watches t
 
 <!--TRENDWATCH:START-->
 
-### 📊 Live trends - updated 2026-12-31 12:06 UTC
+### 📊 Live trends - updated 2027-01-01 12:30 UTC
 
 <img src="reports/latest.svg" alt="Latest TrendWatch trends" width="600">
 
-**🚀 Breakouts on the watchlist**
-
-- ↗️ **new multiplayer games** is breaking out on youtube: +34% over 7D  (1M -7%, 3M +43%)
+_All quiet - no watchlist breakouts in the latest run._
 
 <sub>Auto-updated by TrendWatch · powered by [Trends MCP](https://www.trendsmcp.ai)</sub>
 
